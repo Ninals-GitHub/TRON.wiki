@@ -31,7 +31,7 @@ Before build the kernel, you have to set up the following environment variables.
 
 * GNU_BD
 
-  Set _bin_ directory path name in which _cpp_ and `objcopy` are installed.
+  Set _bin_ directory path name in which _cpp_ and _objcopy_ are installed.
 
   Ex. if you install cpp and objcopy in /usr/bin directory, then set "/usr" to GNU_BD variable.
 
@@ -46,7 +46,9 @@ For example, you can append the above configurations to your .bash_profile at la
 _~/.bash_profile_
 
 `export BD=/cygdrive/c/Users/Nina/Desktop/Documents/tron/T-Kernel2.0/srcpkg/tkernel_source`
+
 `export GNU_BD=/usr`
+
 `export GNUX86=/usr`
 
 ### edit makerules.sysdepend
@@ -56,7 +58,7 @@ So, if you want to build the kernel on your linux, then you have to edit makerul
 
 makerules.sysdepend file is found at the following path.
 
-> makerules.sysdepend
+_makerules.sysdepend_
 
 `srcpkg/tkernel_source/etc/sysdepend/std_x86/makerules.sysdepend`
 
@@ -107,6 +109,7 @@ You may edit the following items.
 ### make the kernel
 
 To make the kernel, you can run make command in kernel/sysmain/build_t2ex/std_x86 directory.
+
 For example,
 `$ cd srcpkg/tkernel_source/kernel/sysmain/build_t2ex/std_x86`
 `$ make`
@@ -114,8 +117,29 @@ For example,
 ### make the bootable ISO image (grub_rescue.iso)
 
 After the kernel is successfully compiled, make the bootable ISO image.
+
 For example,
 `$ make cd`
 
 Finally you can see the grub_rescue.iso in current directory and boot it on VirtualBox!
+
+## Screenshot
+
+### Just after starting
+
+After the kernel is starting up, you can see as the following image.
+
+![Just after starting](http://softwaretechnique.jp/DownLoad/Image/T-Kernel1.png)
+
+### List up demo commands
+
+To list up demo commands, input `?` and then press a enter key.
+
+![list up demo commands](http://softwaretechnique.jp/DownLoad/Image/T-Kernel2.png)
+
+### Tasks runnnig demo
+
+To use `ref` demo command, you can see task states.
+
+![ref demo command](http://softwaretechnique.jp/DownLoad/Image/T-Kernel3.png)
 
