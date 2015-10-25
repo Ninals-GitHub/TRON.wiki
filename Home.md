@@ -8,7 +8,7 @@ For more information about TRON and T-Kernel, visit and see [TRON Forum](http://
 
 ## Running T-Kernel for x86
 
-1.Download an iso image file from the following repogitory path.
+1. Download an iso image file from the following repogitory path.
 TRON/srcpkg/tkernel_source/kernel/sysmain/build_t2ex/std_x86/grub_rescue.iso
 
-2.Set up your VirtualBox to boot from grub_rescue.sio cd-rom image.
+2. Set up your VirtualBox to boot from grub_rescue.sio cd-rom image.
