@@ -58,8 +58,6 @@ So, if you want to build the kernel on your linux, then you have to edit makerul
 
 makerules.sysdepend file is found at the following path.
 
-_makerules.sysdepend_
-
 `srcpkg/tkernel_source/etc/sysdepend/std_x86/makerules.sysdepend`
 
 You may edit the following items.
@@ -83,7 +81,7 @@ You may edit the following items.
  Edit
  <current setting> `AS = $(GNUX86)/bin/i686-pc-linux-gnu-as`
  to
- <may your setting> AS = $(GNUX86)/bin/as
+ <may your setting> `AS = $(GNUX86)/bin/as`
  
 * LD
 
@@ -111,7 +109,9 @@ You may edit the following items.
 To make the kernel, you can run make command in kernel/sysmain/build_t2ex/std_x86 directory.
 
 For example,
+
 `$ cd srcpkg/tkernel_source/kernel/sysmain/build_t2ex/std_x86`
+
 `$ make`
 
 ### make the bootable ISO image (grub_rescue.iso)
