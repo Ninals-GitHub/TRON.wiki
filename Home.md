@@ -119,6 +119,7 @@ For example,
 After the kernel is successfully compiled, make the bootable ISO image.
 
 For example,
+
 `$ make cd`
 
 Finally you can see the grub_rescue.iso in current directory and boot it on VirtualBox!
